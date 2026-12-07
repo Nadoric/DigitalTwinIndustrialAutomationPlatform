@@ -181,3 +181,9 @@ DigitalTwinIndustrialAutomationPlatform/
 - [相机连接与兼容范围](CAMERA_SUPPORT.md)
 - [机器人 TCP 通信协议](ROBOT_PROTOCOL.md)
 - [新增平台模块指南](MODULE_EXTENSION_GUIDE.md)
+
+## 开源许可证
+
+本项目的原创程序代码采用 [GNU 通用公共许可证第 3 版](LICENSE)，仅适用第 3 版，SPDX 标识为 `GPL-3.0-only`。
+
+第三方组件和资源继续适用各自的许可证。
